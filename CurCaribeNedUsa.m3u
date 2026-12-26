@@ -6,7 +6,7 @@ https://seswa.bonce.tv/hls/bonceswa.m3u8
 #EXTINF:-1 tvg-id="DCTV [COLOR red]HD[/COLOR]" thumb="http://cur.watch/images/tv_dctv.png">PlayMedia(&quot;plugin://plugin.video.curwatch/?action=play&amp;video=http://cur.watch/api/get_stream/dctv/kodi/mystream.m3u8cw" tvg-logo="https://i.imgur.com/jmYvx2s.jpg" group-title="Curacao",Nos Païs (720p) [Not 24/7]
 http://highvolume04.streampartner.nl/nos_pais_24_7/nos_pais_24_7/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDirect13.cw@SD" tvg-logo="https://i.imgur.com/T2IbQqv.png" group-title="Curacao",TV Direct 13 (480p) [Not 24/7]
-https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+http://cur.watch/api/get_stream/tvdirect/kodi/mystream.m3u8
 #EXTINF:-1 tvg-id="TVDirect13.cw" tvg-country="CW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/gSgaXl7.png" group-title="Curacao",TV Direct 13 (720p) [Not 24/7
 http://cur.watch/api/get_stream/tvdirect/kodi/mystream.m3u8
 #EXTINF:-1 tvg-id="VAMTV.cw@SD" tvg-logo="https://i.imgur.com/CD1PffA.png" group-title="Curacao",VAM Vid's & More (720p)
